@@ -21,6 +21,6 @@ The primary objective is to move beyond theoretical discussions of blockchain an
 ## 🚀 Quick Start
 To run this project locally:
 1.  Clone the repo: `git clone https://github.com/lfoliveira08/CIS-3353-LO-NS.git`
-2.  Restore packages: `dotnet restore`
+2.  build packages: `dotnet build`
 3.  Run the API: `dotnet run`
-4.  Navigate to `http://localhost:5057` to view the frontend.
+4.  Navigate to and manually open index.html file for frontend visualization 
